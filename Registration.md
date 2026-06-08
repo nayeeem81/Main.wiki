@@ -1,6 +1,6 @@
-Here’s a clear summary of the main points from the **Application Security wiki page** you’re viewing:  
+#  User Registration
 
-### 🔑 Key Points  
+### 🔑 Key Points
 - **User Registration**  
   - Anyone can create an account to purchase products.  
   - Registration requires email verification before login is allowed.  
