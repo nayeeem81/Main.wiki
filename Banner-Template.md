@@ -48,3 +48,4 @@ This is a dynamic image (from database) based banner carousal. This primary use 
 1. All the Ad panels are designed with PanelDisplayViewModel and PostDisplayViewModel.
 2. Only differences are the number of posts and the type of templates. 
 3. Same goes to Product based templates. Same these two models are used for each type of templates. (With extra fields: CategoryID and SubCategoryID). When the product related templates are designed, they are saved in same table. We just know the post by PostType (Product or Ad).
+4. Reuse in the Product Details Page
