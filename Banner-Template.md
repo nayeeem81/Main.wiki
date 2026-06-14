@@ -29,7 +29,7 @@ In the carousal template in a loop the images and their related (id, fie content
 
 ### Java Script:
 1. The code will do the work of the carousal implementation.
-2.Plan is to use plain Vanila java script for the carousal.
+2. Plan is to use plain Vanila java script for the carousal.
 
 ## Conclusion:
 This is a dynamic image (from database) based banner carousal. This primary use is in the home page. User can place the template panel anywhere in any page.
