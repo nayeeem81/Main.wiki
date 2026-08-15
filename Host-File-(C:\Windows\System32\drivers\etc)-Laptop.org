@@ -1,0 +1,11 @@
+127.0.0.1 localhost
+
+127.0.0.1 tenant1.com
+
+127.0.0.1 tenant2.com
+
+127.0.0.1 finearts.com
+
+127.0.0.1 lifestyles.com
+
+127.0.0.1 app.internal
